@@ -803,25 +803,25 @@ namespace mk152
 				flag2 = this.KEYBOARD.BackColor == Color.OrangeRed;
 				if (flag2)
 				{
-					this.Timer1.Interval = 110;
+					this.Timer1.Interval = 10;
 					this.KEYBOARD_IN();
 				}
 				flag2 = this.PRINTER.BackColor == Color.OrangeRed;
 				if (flag2)
 				{
-					this.Timer1.Interval = 110;
+					this.Timer1.Interval = 10;
 					this.PRINTER_OUT();
 				}
 				flag2 = this.READER.BackColor == Color.OrangeRed;
 				if (flag2)
 				{
-					this.Timer1.Interval = 20;
+					this.Timer1.Interval = 1;
 					this.READER_IN();
 				}
 				flag2 = this.PUNCH.BackColor == Color.OrangeRed;
 				if (flag2)
 				{
-					this.Timer1.Interval = 20;
+					this.Timer1.Interval = 1;
 					this.PUNCH_OUT();
 				}
 			}
